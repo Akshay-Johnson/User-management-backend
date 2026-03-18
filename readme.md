@@ -14,7 +14,7 @@
 - Validation using schema
 
 # Note
-In config/default.json - change "your_password" to your postgres password
+In config/default.json - change "your_username" and  "your_password" to your postgres username and password.
 
 ## Setup
 ```bash

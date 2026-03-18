@@ -11,9 +11,9 @@
   },
   "postgresql": {
     "client": "pg",
-    "connection": "postgres://postgres:admin12345@localhost:5432/user_dashboard",
+    "connection": "postgres://your_username:your_password@localhost:5432/user_dashboard",
     "host": "localhost",
-    "user": "postgres",
+    "user": "your_username",
     "password": "your_password",
     "database": "user_dashboard"
   }

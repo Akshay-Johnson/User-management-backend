@@ -121,4 +121,4 @@ dist
 lib/
 public/
 test/
-.prettierrc/
+.prettierrc

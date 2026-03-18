@@ -1,4 +1,4 @@
-# Backend - Featherjs
+# Backend - Nodejs (Featherjs)
 
 ## Tech Stack
 - Node.js

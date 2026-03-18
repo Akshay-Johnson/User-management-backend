@@ -14,7 +14,7 @@
     "connection": "postgres://postgres:admin12345@localhost:5432/user_dashboard",
     "host": "localhost",
     "user": "postgres",
-    "password": "admin12345",
+    "password": "your_password",
     "database": "user_dashboard"
   }
 }
